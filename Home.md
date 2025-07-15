@@ -1,9 +1,8 @@
 # Projects
-- 빨래하는날 LaundryDay
+- 빨래하는날 LaundryDay : [GitHub](https://github.com/juhnny/laundryday-public) 
 
-[Repository](https://github.com/juhnny/laundryday-public) 
+- 시선집 DailyDiscovery : [GitHub](https://github.com/juhnny/DailyDiscovery) 
 
-- 시선집 DailyDiscovery
 - 씩씩 Seekseek
 
 # Android
